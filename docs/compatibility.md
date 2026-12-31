@@ -31,7 +31,7 @@ npx skills update
 npx skills remove decision-driven
 ```
 
-Private GitHub repositories use existing Git, GitHub CLI, or SSH authentication. The CLI can pin `owner/repo@<sha>`. Default method is symlink; `--copy` is available. `skills add` has no `--dry-run`; use `--list` to preview available skills, then install. Dry-run exists on `skills install`, `skills migrate`, and this repository's `scripts/skills.sh`.
+The CLI can pin `nitsh/skills@<sha>`. Default method is symlink; `--copy` is available. `skills add` has no `--dry-run`; use `--list` to preview available skills, then install. Dry-run exists on `skills install`, `skills migrate`, and this repository's `scripts/skills.sh`.
 
 Supported `--agent` values are documented by the skills CLI, including `cursor`, `codex`, `claude-code`, `github-copilot`, and `goose`. Orca is not a skills CLI agent target. Install into the directories of the agent Orca is hosting.
 
